@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-16T08:19:11Z
 progress: 0%
 prd: .claude/prds/zenfi.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/jieyujing/zenfi-accounting/issues/1
 ---
 
 # Epic: ZenFi - Minimalist Accounting Web App
@@ -136,15 +136,15 @@ High-level task categories that will be created:
 The architecture prioritizes simplicity and performance while maintaining extensibility for future features like multi-device sync and advanced analytics.
 
 ## Tasks Created
-- [ ] 001.md - Project Setup & Foundation (parallel: true) - 8 hours
-- [ ] 002.md - Data Layer Architecture (parallel: true) - 12 hours
-- [ ] 003.md - Quick Entry System (parallel: false, depends on: [002]) - 10 hours
-- [ ] 004.md - Transaction Management (parallel: true, depends on: [002]) - 14 hours
-- [ ] 005.md - Category System (parallel: true, depends on: [002]) - 10 hours
-- [ ] 006.md - Dashboard & Charts (parallel: false, depends on: [002, 004]) - 16 hours
-- [ ] 007.md - Export Functionality (parallel: true, depends on: [002, 004]) - 6 hours
-- [ ] 008.md - Performance & Polish (parallel: false, depends on: [001, 003, 004, 006]) - 12 hours
-- [ ] 009.md - Testing & QA (parallel: false, depends on: [001, 002, 003, 004, 005, 006, 007]) - 18 hours
+- [ ] #2 - Project Setup & Foundation (parallel: true)
+- [ ] #3 - Data Layer Architecture (parallel: true)
+- [ ] #4 - Quick Entry System (parallel: false)
+- [ ] #5 - Transaction Management (parallel: true)
+- [ ] #6 - Category System (parallel: true)
+- [ ] #7 - Dashboard & Charts (parallel: false)
+- [ ] #8 - Export Functionality (parallel: true)
+- [ ] #9 - Performance & Polish (parallel: false)
+- [ ] #10 - Testing & QA (parallel: false)
 
 Total tasks: 9
 Parallel tasks: 5
