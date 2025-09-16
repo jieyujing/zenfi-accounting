@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #f9b8c8;
+        --secondary-color: #fcf8f9;
+        --text-primary: #1b0d11;
+        --text-secondary: #9a4c5f;
+      }
+      .glass-effect {
+        background: rgba(252, 248, 249, 0.7);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[var(--secondary-color)]" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root overflow-x-hidden">
+<main class="flex-grow">
+<header class="sticky top-0 z-10 glass-effect">
+<div class="flex items-center p-4">
+<button class="text-[var(--text-primary)]">
+<span class="material-symbols-outlined"> arrow_back_ios_new </span>
+</button>
+<h1 class="flex-1 text-center text-xl font-bold text-[var(--text-primary)]">设置</h1>
+<div class="w-8"></div>
+</div>
+</header>
+<div class="p-4 space-y-8">
+<section>
+<h2 class="text-lg font-bold text-[var(--text-primary)] mb-4">数据管理</h2>
+<div class="rounded-2xl overflow-hidden glass-effect shadow-sm">
+<div class="flex items-center justify-between p-4 border-b border-pink-100">
+<div>
+<p class="text-base font-medium text-[var(--text-primary)]">自动数据同步</p>
+<p class="text-sm text-[var(--text-secondary)]">启用后数据将定期同步到云端</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-pink-200 dark:peer-focus:ring-pink-300 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-[var(--primary-color)]"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-4 border-b border-pink-100">
+<p class="text-base font-normal text-[var(--text-primary)]">手动同步</p>
+<button class="min-w-[84px] h-9 px-5 bg-white text-[var(--text-primary)] text-sm font-medium rounded-full shadow-sm hover:bg-pink-50 transition-all duration-300">
+                  同步
+                </button>
+</div>
+<div class="flex items-center justify-between p-4">
+<p class="text-base font-normal text-[var(--text-primary)]">导出数据 (CSV)</p>
+<button class="min-w-[84px] h-9 px-5 bg-white text-[var(--text-primary)] text-sm font-medium rounded-full shadow-sm hover:bg-pink-50 transition-all duration-300">
+                  导出
+                </button>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold text-[var(--text-primary)] mb-4">关于我们</h2>
+<div class="rounded-2xl p-4 glass-effect shadow-sm">
+<p class="text-base text-[var(--text-primary)] mb-3">这是一个极简的个人记账应用，旨在为您提供简洁、高效的财务管理体验。</p>
+<a class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)] underline" href="#">服务条款</a> |
+              <a class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)] underline" href="#">隐私政策</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="sticky bottom-0 z-10 glass-effect border-t border-pink-100">
+<nav class="flex justify-around py-2 px-4">
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--text-secondary)] w-1/4" href="#">
+<span class="material-symbols-outlined"> dashboard </span>
+<span class="text-xs font-medium">仪表盘</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--text-secondary)] w-1/4" href="#">
+<span class="material-symbols-outlined"> bar_chart </span>
+<span class="text-xs font-medium">报表</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--text-secondary)] w-1/4" href="#">
+<span class="material-symbols-outlined"> label </span>
+<span class="text-xs font-medium">分类</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--text-primary)] w-1/4" href="#">
+<div class="bg-[var(--primary-color)] p-2 rounded-full">
+<span class="material-symbols-outlined text-white"> settings </span>
+</div>
+<span class="text-xs font-bold">设置</span>
+</a>
+</nav>
+<div class="h-5 bg-transparent"></div>
+</footer>
+</div>
+
+</body></html>

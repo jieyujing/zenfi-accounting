@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans+SC%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #f9b8c8;
+      }
+      .frosted-glass {
+        background-color: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#fdeef2]">
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans SC", sans-serif;'>
+<div class="flex-grow">
+<header class="sticky top-0 z-10 frosted-glass">
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-[#331c22] flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-white/70">
+<span class="material-symbols-outlined"> arrow_back_ios_new </span>
+</button>
+<h1 class="text-[#331c22] text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">报表</h1>
+<div class="w-10"></div>
+</div>
+<div class="px-4 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-[#f9e2e8] p-1 shadow-inner">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-4 text-center text-sm font-semibold transition-all duration-300 ease-in-out has-[:checked]:bg-white has-[:checked]:text-[#d47087] has-[:checked]:shadow-md text-[#9a4c5f]">
+<span class="truncate">支出</span>
+<input checked="" class="invisible w-0" name="transactionType" type="radio" value="支出"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-4 text-center text-sm font-semibold transition-all duration-300 ease-in-out has-[:checked]:bg-white has-[:checked]:text-[#d47087] has-[:checked]:shadow-md text-[#9a4c5f]">
+<span class="truncate">收入</span>
+<input class="invisible w-0" name="transactionType" type="radio" value="收入"/>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-center p-4">
+<button class="flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-sm font-medium text-[#331c22] shadow-sm hover:bg-white">
+<span>2024年5月</span>
+<span class="material-symbols-outlined text-base"> expand_more </span>
+</button>
+</div>
+</header>
+<main class="p-4 space-y-8">
+<section class="frosted-glass rounded-2xl p-6 shadow-lg">
+<h2 class="text-lg font-bold text-[#331c22] mb-4">支出分布</h2>
+<div class="flex items-center justify-center">
+<div class="relative w-48 h-48">
+<svg class="size-full" viewBox="0 0 36 36">
+<circle class="text-[#f9e2e8]" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-[#f9b8c8]" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-dasharray="50, 100" stroke-linecap="round" stroke-width="4" transform="rotate(-90 18 18)"></circle>
+<circle class="text-[#e89cb0]" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-dasharray="30, 100" stroke-dashoffset="-50" stroke-linecap="round" stroke-width="4" transform="rotate(-90 18 18)"></circle>
+<circle class="text-[#d47087]" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-dasharray="15, 100" stroke-dashoffset="-80" stroke-linecap="round" stroke-width="4" transform="rotate(-90 18 18)"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-xs text-[#9a4c5f]">总支出</span>
+<span class="text-2xl font-bold text-[#331c22]">¥1,250</span>
+</div>
+</div>
+</div>
+<div class="mt-6 space-y-3">
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#f9b8c8]"></span>
+<span>餐饮</span>
+</div>
+<span class="font-medium text-[#331c22]">¥625.00 (50%)</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#e89cb0]"></span>
+<span>购物</span>
+</div>
+<span class="font-medium text-[#331c22]">¥375.00 (30%)</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#d47087]"></span>
+<span>交通</span>
+</div>
+<span class="font-medium text-[#331c22]">¥187.50 (15%)</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#f9e2e8]"></span>
+<span>其他</span>
+</div>
+<span class="font-medium text-[#331c22]">¥62.50 (5%)</span>
+</div>
+</div>
+</section>
+<section class="frosted-glass rounded-2xl p-6 shadow-lg">
+<h2 class="text-lg font-bold text-[#331c22] mb-4">收支趋势</h2>
+<div class="h-64">
+<div class="grid grid-cols-5 gap-4 h-full items-end">
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-full h-full flex items-end">
+<div class="w-full bg-[#f9e2e8] rounded-t-lg group-hover:bg-[#f9b8c8] transition-all" style="height: 60%">
+<div class="bg-[#d47087] rounded-t-lg" style="height: 50%"></div>
+</div>
+</div>
+<span class="text-xs text-[#9a4c5f]">1月</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-full h-full flex items-end">
+<div class="w-full bg-[#f9e2e8] rounded-t-lg group-hover:bg-[#f9b8c8] transition-all" style="height: 80%">
+<div class="bg-[#d47087] rounded-t-lg" style="height: 60%"></div>
+</div>
+</div>
+<span class="text-xs text-[#9a4c5f]">2月</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-full h-full flex items-end">
+<div class="w-full bg-[#f9e2e8] rounded-t-lg group-hover:bg-[#f9b8c8] transition-all" style="height: 50%">
+<div class="bg-[#d47087] rounded-t-lg" style="height: 70%"></div>
+</div>
+</div>
+<span class="text-xs text-[#9a4c5f]">3月</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-full h-full flex items-end">
+<div class="w-full bg-[#f9e2e8] rounded-t-lg group-hover:bg-[#f9b8c8] transition-all" style="height: 90%">
+<div class="bg-[#d47087] rounded-t-lg" style="height: 40%"></div>
+</div>
+</div>
+<span class="text-xs text-[#9a4c5f]">4月</span>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-full h-full flex items-end">
+<div class="w-full bg-[#f9e2e8] rounded-t-lg group-hover:bg-[#f9b8c8] transition-all" style="height: 75%">
+<div class="bg-[#d47087] rounded-t-lg" style="height: 80%"></div>
+</div>
+</div>
+<span class="text-xs text-[#9a4c5f]">5月</span>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-6 mt-4 text-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#d47087]"></span>
+<span>支出</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-[#f9e2e8]"></span>
+<span>收入</span>
+</div>
+</div>
+</section>
+</main>
+</div>
+<nav class="sticky bottom-0 z-10 frosted-glass border-t border-white/20">
+<div class="flex justify-around py-2">
+<a class="flex flex-col items-center justify-center gap-1 text-[#9a4c5f] w-1/4" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-xs font-medium">仪表盘</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[#d47087] w-1/4" href="#">
+<span class="material-symbols-outlined">pie_chart</span>
+<p class="text-xs font-bold">报表</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[#9a4c5f] w-1/4" href="#">
+<span class="material-symbols-outlined">category</span>
+<p class="text-xs font-medium">分类</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-[#9a4c5f] w-1/4" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-xs font-medium">设置</p>
+</a>
+</div>
+<div class="pb-safe"></div>
+</nav>
+</div>
+
+</body></html>

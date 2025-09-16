@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #f9b8c8;
+        --secondary-color: #f3e7ea;
+        --text-primary: #1b0d11;
+        --text-secondary: #9a4c5f;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#fcf8f9] font-sans" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex min-h-screen flex-col">
+<div class="fixed bottom-24 right-4 z-10">
+<button class="flex size-16 cursor-pointer items-center justify-center rounded-full bg-[var(--primary-color)] text-[var(--text-primary)] shadow-lg">
+<span class="material-symbols-outlined" style="font-size: 32px">add</span>
+</button>
+</div>
+<main class="flex-grow pb-28">
+<header class="sticky top-0 z-10 bg-white/80 p-4 pb-2 backdrop-blur-sm">
+<h1 class="text-center text-xl font-bold text-[var(--text-primary)]">
+            仪表盘
+          </h1>
+</header>
+<div class="p-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2 rounded-xl bg-white p-4 shadow-sm">
+<p class="text-sm font-medium text-[var(--text-secondary)]">
+                总收入
+              </p>
+<p class="text-2xl font-bold text-[var(--text-primary)]">
+                ¥2,500
+              </p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-white p-4 shadow-sm">
+<p class="text-sm font-medium text-[var(--text-secondary)]">
+                总支出
+              </p>
+<p class="text-2xl font-bold text-[var(--text-primary)]">
+                ¥1,800
+              </p>
+</div>
+</div>
+</div>
+<div class="px-4 py-4">
+<div class="rounded-xl bg-white p-4 shadow-sm">
+<div class="flex items-baseline justify-between">
+<div>
+<p class="text-sm font-medium text-[var(--text-secondary)]">
+                  收支趋势
+                </p>
+<p class="text-3xl font-bold tracking-tight text-[var(--text-primary)]">
+                  ¥700
+                </p>
+</div>
+<div class="flex items-center gap-1">
+<p class="text-sm font-normal text-[var(--text-secondary)]">
+                  本月
+                </p>
+<p class="text-sm font-medium text-green-600">+15%</p>
+</div>
+</div>
+<div class="mt-4 h-40">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 400 160" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="chartGradient" x1="0" x2="0" y1="0" y2="160">
+<stop stop-color="#f9b8c8" stop-opacity="0.4"></stop>
+<stop offset="1" stop-color="#f9b8c8" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+<path d="M0 110L50 90L100 120L150 60L200 80L250 50L300 90L350 70L400 100V160H0V110Z" fill="url(#chartGradient)"></path>
+<path d="M0 110L50 90L100 120L150 60L200 80L250 50L300 90L350 70L400 100" stroke="#f9b8c8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+</svg>
+</div>
+<div class="mt-2 flex justify-between text-xs text-[var(--text-secondary)]">
+<span>周一</span>
+<span>周二</span>
+<span>周三</span>
+<span>周四</span>
+<span>周五</span>
+<span>周六</span>
+<span>周日</span>
+</div>
+</div>
+</div>
+<div class="px-4">
+<h2 class="text-lg font-bold text-[var(--text-primary)]">
+            最近交易
+          </h2>
+</div>
+<div class="mt-2 flex flex-col gap-2 px-4">
+<div class="flex items-center justify-between rounded-xl bg-white p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-[var(--secondary-color)] text-[var(--text-primary)]">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<p class="font-medium text-[var(--text-primary)]">午餐</p>
+<p class="text-sm text-[var(--text-secondary)]">餐饮</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-¥25</p>
+</div>
+<div class="flex items-center justify-between rounded-xl bg-white p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-[var(--secondary-color)] text-[var(--text-primary)]">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="font-medium text-[var(--text-primary)]">工资收入</p>
+<p class="text-sm text-[var(--text-secondary)]">工资</p>
+</div>
+</div>
+<p class="font-medium text-green-600">+¥2,000</p>
+</div>
+<div class="flex items-center justify-between rounded-xl bg-white p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-[var(--secondary-color)] text-[var(--text-primary)]">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<div>
+<p class="font-medium text-[var(--text-primary)]">购物</p>
+<p class="text-sm text-[var(--text-secondary)]">购物</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-¥150</p>
+</div>
+<div class="flex items-center justify-between rounded-xl bg-white p-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-[var(--secondary-color)] text-[var(--text-primary)]">
+<span class="material-symbols-outlined">directions_bus</span>
+</div>
+<div>
+<p class="font-medium text-[var(--text-primary)]">公交</p>
+<p class="text-sm text-[var(--text-secondary)]">交通</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-¥5</p>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 z-10 border-t border-[var(--secondary-color)] bg-white/80 p-2 backdrop-blur-sm">
+<div class="flex justify-around">
+<a class="flex flex-1 flex-col items-center gap-1 rounded-lg py-1 text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-xs font-medium">仪表盘</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 rounded-lg py-1 text-[var(--text-secondary)]" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-xs font-medium">报表</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 rounded-lg py-1 text-[var(--text-secondary)]" href="#">
+<span class="material-symbols-outlined">category</span>
+<p class="text-xs font-medium">分类</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 rounded-lg py-1 text-[var(--text-secondary)]" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-xs font-medium">设置</p>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>
